@@ -1,7 +1,3 @@
------ good but this one was leaked at https://discord.gg/mHAWCh5Q ---
-
---- Casual Free Op Sources ---
-
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 local CoreGui = game:GetService("CoreGui")
